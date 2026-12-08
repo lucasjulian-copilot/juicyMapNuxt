@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  /* Typographie Geist (chargée via @nuxt/fonts) */
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+
+  /* Palette Juicy */
+  --color-juicy-50: #fffbe6;
+  --color-juicy-100: #fff3c4;
+  --color-juicy-200: #ffe082;
+  --color-juicy-300: #ffd24c;
+  --color-juicy-400: #ffc107;
+  --color-juicy-500: #f5b000;
+  --color-juicy-600: #d99b00;
+  --color-juicy-700: #b88600;
+  --color-juicy-800: #8f6800;
+  --color-juicy-900: #664a00;
+  --color-juicy-950: #362600;
+  --color-light: #ffffff;
+  --color-dark: #000000;
+}
+
+:root,
+:host {
+  --ui-color-primary-50: var(--color-juicy-50);
+  --ui-color-primary-100: var(--color-juicy-100);
+  --ui-color-primary-200: var(--color-juicy-200);
+  --ui-color-primary-300: var(--color-juicy-300);
+  --ui-color-primary-400: var(--color-juicy-400);
+  --ui-color-primary-500: var(--color-juicy-500);
+  --ui-color-primary-600: var(--color-juicy-600);
+  --ui-color-primary-700: var(--color-juicy-700);
+  --ui-color-primary-800: var(--color-juicy-800);
+  --ui-color-primary-900: var(--color-juicy-900);
+  --ui-color-primary-950: var(--color-juicy-950);
+  --ui-primary: var(--ui-color-primary-500);
+
+  /* Surfaces & textes light mode teintés Juicy (jamais blanc pur) */
+  --ui-bg: var(--color-light);
+  --ui-bg-muted: var(--color-juicy-100);
+  --ui-bg-elevated: #fffef7;
+  --ui-bg-accented: var(--color-juicy-200);
+  --ui-border: var(--color-juicy-200);
+  --ui-border-muted: var(--color-juicy-100);
+  --ui-text: var(--color-juicy-950);
+  --ui-text-highlighted: var(--color-juicy-900);
+  --ui-text-muted: var(--color-juicy-800);
+}

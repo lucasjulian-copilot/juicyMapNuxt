@@ -1,5 +1,6 @@
 <template>
-  <div>
+  <UApp>
+    <Navbar />
     <NuxtPage />
-  </div>
+  </UApp>
 </template>

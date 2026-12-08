@@ -1,0 +1,26 @@
+{
+  "juicy": {
+    "50": { "$value": "#FFFBE6", "$type": "color" },
+    "100": { "$value": "#FFF3C4", "$type": "color" },
+    "200": { "$value": "#FFE082", "$type": "color" },
+    "300": { "$value": "#FFD24C", "$type": "color" },
+    "400": { "$value": "#FFC107", "$type": "color" },
+    "500": { "$value": "#F5B000", "$type": "color" },
+    "600": { "$value": "#D99B00", "$type": "color" },
+    "700": { "$value": "#B88600", "$type": "color" },
+    "800": { "$value": "#8F6800", "$type": "color" },
+    "900": { "$value": "#664A00", "$type": "color" },
+    "950": { "$value": "#362600", "$type": "color" }
+  },
+  "semantic": {
+    "primary": { "$value": "{juicy.500}", "$type": "color" },
+    "primary-hover": { "$value": "{juicy.600}", "$type": "color" },
+    "bg": { "$value": "{juicy.50}", "$type": "color" },
+    "bg-muted": { "$value": "{juicy.100}", "$type": "color" },
+    "bg-elevated": { "$value": "#FFFEF7", "$type": "color" },
+    "border": { "$value": "{juicy.200}", "$type": "color" },
+    "text": { "$value": "{juicy.950}", "$type": "color" },
+    "text-highlighted": { "$value": "{juicy.900}", "$type": "color" },
+    "text-muted": { "$value": "{juicy.800}", "$type": "color" }
+  }
+}
