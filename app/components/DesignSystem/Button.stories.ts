@@ -25,10 +25,11 @@ type Story = StoryObj<typeof meta>;
 
 export const Primary: Story = {
   args: {
-    label: "Rechercher ici",
+    label: "Autour de moi →",
     color: "primary",
     variant: "solid",
-    size: "md",
+    size: "lg",
+    icon: "i-lucide-locate-fixed",
   },
 };
 
@@ -36,13 +37,19 @@ export const Variants: Story = {
   render: () => ({
     components: { UButton },
     template: `
-      <div class="flex flex-wrap items-center gap-3">
-        <UButton color="primary" variant="solid" label="Solid" />
-        <UButton color="primary" variant="outline" label="Outline" />
-        <UButton color="primary" variant="soft" label="Soft" />
-        <UButton color="primary" variant="subtle" label="Subtle" />
-        <UButton color="primary" variant="ghost" label="Ghost" />
-        <UButton color="primary" variant="link" label="Link" />
+      <div class="flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <UButton color="primary" variant="solid" label="Solid (#09090B sur #F5C518)" />
+          <UButton color="primary" variant="outline" label="Outline" />
+          <UButton color="primary" variant="soft" label="Soft" />
+          <UButton color="primary" variant="subtle" label="Subtle" />
+          <UButton color="primary" variant="ghost" label="Ghost" />
+          <UButton color="primary" variant="link" label="Link" />
+        </div>
+        <div class="flex flex-wrap items-center gap-3">
+          <UButton color="neutral" variant="solid" label="Neutral Solid (#FFFFFF sur #09090B)" />
+          <UButton color="neutral" variant="outline" label="Neutral Outline" />
+        </div>
       </div>
     `,
   }),

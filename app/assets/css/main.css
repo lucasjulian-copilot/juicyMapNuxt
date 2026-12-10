@@ -5,20 +5,23 @@
   /* Typographie Geist (chargée via @nuxt/fonts) */
   --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
 
-  /* Palette Juicy */
-  --color-juicy-50: #fffbe6;
-  --color-juicy-100: #fff3c4;
-  --color-juicy-200: #ffe082;
-  --color-juicy-300: #ffd24c;
-  --color-juicy-400: #ffc107;
-  --color-juicy-500: #f5b000;
-  --color-juicy-600: #d99b00;
-  --color-juicy-700: #b88600;
-  --color-juicy-800: #8f6800;
-  --color-juicy-900: #664a00;
-  --color-juicy-950: #362600;
+  /* Palette Juicy (centrée sur #F5C518) */
+  --color-juicy-50: #fefce8;
+  --color-juicy-100: #fef9c3;
+  --color-juicy-200: #fef08a;
+  --color-juicy-300: #fde047;
+  --color-juicy-400: #facc15;
+  --color-juicy-500: #f5c518;
+  --color-juicy-600: #ca9a04;
+  --color-juicy-700: #a17407;
+  --color-juicy-800: #855b0e;
+  --color-juicy-900: #714b12;
+  --color-juicy-950: #422806;
+
+  /* Statuts & Neutres de base */
+  --color-status-success: #22c55e;
   --color-light: #ffffff;
-  --color-dark: #000000;
+  --color-dark: #09090b;
 }
 
 :root,
@@ -34,16 +37,21 @@
   --ui-color-primary-800: var(--color-juicy-800);
   --ui-color-primary-900: var(--color-juicy-900);
   --ui-color-primary-950: var(--color-juicy-950);
-  --ui-primary: var(--ui-color-primary-500);
+  --ui-primary: var(--color-juicy-500);
+  --ui-success: var(--color-status-success);
 
-  /* Surfaces & textes light mode teintés Juicy (jamais blanc pur) */
-  --ui-bg: var(--color-light);
-  --ui-bg-muted: var(--color-juicy-100);
-  --ui-bg-elevated: #fffef7;
-  --ui-bg-accented: var(--color-juicy-200);
-  --ui-border: var(--color-juicy-200);
-  --ui-border-muted: var(--color-juicy-100);
-  --ui-text: var(--color-juicy-950);
-  --ui-text-highlighted: var(--color-juicy-900);
-  --ui-text-muted: var(--color-juicy-800);
+  /* Surfaces, bordures & textes neutres Zinc */
+  --ui-bg: #ffffff;
+  --ui-bg-muted: #fafafa;
+  --ui-bg-elevated: #fafafa;
+  --ui-bg-accented: #e4e4e7;
+  --ui-bg-inverted: #09090b;
+  --ui-border: #e4e4e7;
+  --ui-border-muted: #f4f4f5;
+  --ui-border-accented: #d4d4d8;
+  --ui-text: #09090b;
+  --ui-text-highlighted: #09090b;
+  --ui-text-muted: #71717a;
+  --ui-text-dimmed: #71717a;
+  --ui-text-inverted: #ffffff;
 }

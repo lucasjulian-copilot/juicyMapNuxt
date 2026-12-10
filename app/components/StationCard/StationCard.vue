@@ -13,7 +13,7 @@ defineProps<{
       <div class="text-highlighted font-semibold">{{ title }}</div>
       <div class="mt-1 text-muted text-sm">{{ town }}</div>
 
-      <UBadge v-if="maxPowerKW" class="mt-2" color="primary" size="sm"
+      <UBadge v-if="maxPowerKW" class="mt-2" color="primary" variant="solid" size="sm"
         >{{ maxPowerKW }} kW</UBadge
       >
     </template>
